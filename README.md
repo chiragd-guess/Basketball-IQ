@@ -199,7 +199,4 @@ papers/kalshi_comparison_research_paper.pdf
 
 ```
 
-## License
 
-This project is released under the MIT License.
-```
