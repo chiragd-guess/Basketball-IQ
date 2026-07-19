@@ -108,10 +108,8 @@ My responsibilities included:
 
 ## Repository Structure
 
-```
-
+```text
 Basketball-IQ/
-│
 ├── README.md
 ├── LICENSE
 ├── .gitignore
@@ -154,11 +152,9 @@ Basketball-IQ/
 │   └── integrations/
 │       └── kalshi_api_integration.py
 │
-├── papers/
-│   └── kalshi_comparison_research_paper.pdf
-
+└── papers/
+    └── kalshi_comparison_research_paper.pdf
 ```
-
 ## Technologies Used
 
 ### Programming & Data Processing
