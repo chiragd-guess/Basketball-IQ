@@ -5,7 +5,7 @@
 
 Basketball IQ is a college basketball analytics research project investigating whether statistical forecasting models can outperform market-based probability estimates.
 
-The project compares Basketball IQ statistical forecasts against Kalshi prediction market probabilities across NCAA basketball games, evaluating prediction accuracy, confidence calibration, and forecasting behaviour.
+The project compares Basketball IQ statistical forecasts against Kalshi prediction market probabilities across NCAA basketball games, analysing prediction accuracy, confidence calibration, and forecasting behaviour.
 
 ## Research Timeline
 
@@ -17,7 +17,7 @@ Can statistical models built from basketball performance metrics produce more ac
 
 ## Dataset
 
-The study analysed:
+The research analysed:
 
 - **1,544 completed NCAA basketball games**
 - **468 direct Basketball IQ vs. Kalshi forecast comparisons**
@@ -33,50 +33,53 @@ Data was collected from multiple basketball analytics and prediction sources:
 
 ## Methodology
 
-The research pipeline consisted of three major stages:
+The project pipeline consisted of four main stages:
 
 ### 1. Data Collection
 
-Automated data acquisition pipelines were developed to collect basketball statistics, prediction probabilities, and game outcomes.
+Automated data collection pipelines were developed to gather basketball statistics, market probabilities, and game outcomes.
 
-Tools and methods used:
+Data sources included:
+
+- ESPN game data
+- Sports Reference historical results
+- KenPom advanced statistics
+- BPM statistics
+- Betting odds data
+- Kalshi prediction market forecasts
+
+Tools used:
 
 - Python
 - Selenium
 - Beautiful Soup
-- API integrations
-- Automated web scraping workflows
+- APIs
+- Web scraping workflows
 
-Collected data included:
+### 2. Data Cleaning and Processing
 
-- Historical NCAA game results
-- Team performance statistics
-- Advanced basketball metrics
-- Betting market information
-- Kalshi prediction probabilities
+Collected datasets were cleaned, validated, and prepared for analysis through:
 
-### 2. Data Processing
-
-Raw datasets from different sources were cleaned, validated, and integrated through:
-
-- Team-name standardisation
+- Team name standardisation
 - Dataset reconciliation
+- Data formatting
 - Missing data handling
-- Feature preparation
-- Outcome verification
-
-The processed datasets were structured for statistical comparison and forecasting evaluation.
+- Multi-source dataset merging
 
 ### 3. Forecast Evaluation
 
-Prediction performance was evaluated using:
+The processed datasets were used to evaluate prediction performance through:
 
-- Overall prediction accuracy
+- Overall accuracy comparison
 - Confidence threshold analysis
 - Calibration performance
 - Confidence group reliability
 - Venue-related bias analysis
 - Statistical significance testing
+
+### 4. Comparative Analysis
+
+Basketball IQ statistical forecasts were compared against Kalshi market predictions to evaluate whether data-driven models could outperform prediction markets.
 
 ## Results
 
@@ -85,22 +88,23 @@ Prediction performance was evaluated using:
 | Basketball IQ Statistical Model | **70.1%** |
 | Kalshi Prediction Market | **68.6%** |
 
-Basketball IQ achieved higher prediction accuracy than Kalshi across the evaluated games.
+Basketball IQ achieved higher prediction accuracy than Kalshi across the evaluated NCAA basketball games.
 
 The findings suggest that statistical forecasting approaches can provide competitive or improved predictions compared with market-based probability estimates.
 
 ## My Contribution
 
-I developed the data acquisition and analytical infrastructure supporting the Basketball IQ research pipeline.
+I developed the data acquisition and preparation infrastructure that supported the Basketball IQ research pipeline.
 
 My responsibilities included:
 
-- Designed and implemented automated data collection pipelines using Selenium, Beautiful Soup, and API integrations.
-- Collected basketball data from ESPN, Sports Reference, KenPom, BPM, betting odds providers, and Kalshi prediction markets.
-- Built scraping workflows to gather historical games, team statistics, advanced metrics, and prediction probabilities.
-- Cleaned and validated large datasets by resolving team-name inconsistencies and formatting differences across sources.
-- Integrated datasets from multiple sources into a unified research database.
-- Prepared validated datasets used for statistical analysis and Basketball IQ vs. Kalshi forecasting comparisons.
+- Designed and implemented automated data scraping pipelines for basketball statistics, prediction market data, and game information.
+- Collected data from ESPN, Sports Reference, KenPom, BPM, betting odds providers, and Kalshi prediction markets.
+- Built workflows to gather historical games, team statistics, advanced metrics, and prediction probabilities.
+- Cleaned and standardised raw datasets by resolving team-name inconsistencies and formatting differences.
+- Integrated datasets from multiple sources into structured research-ready formats.
+- Validated collected data and prepared final datasets for statistical analysis and forecasting evaluation.
+- Submitted cleaned and processed datasets for modelling, comparison, and further research analysis.
 
 ## Repository Structure
 
@@ -124,34 +128,34 @@ Basketball-IQ/
 ├── src/
 │   │
 │   ├── data_collection/
-│   │   ├── odds_api_collector.py
-│   │   ├── sports_reference_scraper.py
-│   │   ├── espn_schedule_collector.py
-│   │   ├── kenpom_stats_scraper.py
-│   │   ├── bpm_data_scraper.py
-│   │   └── kalshi_data_scraper.py
+│   │   ├── betting_odds_collector.py
+│   │   ├── sports_reference_game_collector.py
+│   │   ├── espn_game_data_collector.py
+│   │   ├── kenpom_team_statistics_collector.py
+│   │   ├── bpm_statistics_collector.py
+│   │   └── kalshi_market_forecast_collector.py
 │   │
 │   ├── preprocessing/
-│   │   ├── dataset_cleaning.py
+│   │   ├── basketball_data_cleaning.py
 │   │   ├── team_name_mapping.py
-│   │   ├── bpm_team_mapping.py
-│   │   └── dataset_merging.py
+│   │   ├── bpm_team_name_mapping.py
+│   │   └── multi_source_dataset_merging.py
 │   │
-│   ├── modelling/
-│   │   ├── prediction_dataset_builder.py
-│   │   └── game_result_merger.py
+│   ├── prediction_pipeline/
+│   │   ├── forecast_evaluation_dataset_builder.py
+│   │   └── game_outcome_integration.py
 │   │
 │   ├── analysis/
+│   │   ├── basketball_iq_baseline_analysis.py
 │   │   ├── confidence_threshold_analysis.py
-│   │   ├── kalshi_sensitivity_analysis.py
-│   │   ├── baseline_prediction_analysis.py
-│   │   └── kalshi_accuracy_analysis.py
+│   │   ├── kalshi_forecast_accuracy_analysis.py
+│   │   └── kalshi_sensitivity_analysis.py
 │   │
 │   └── integrations/
-│       └── khalsi_connection.py
+│       └── kalshi_api_integration.py
 │
-└── papers/
-└── basketball_iq_kalshi_comparison_paper.pdf
+├── papers/
+│   └── kalshi_comparison_research_paper.pdf
 
 ```
 
@@ -168,14 +172,15 @@ Basketball-IQ/
 - Selenium
 - Beautiful Soup
 - APIs
-- Web scraping pipelines
+- Automated scraping pipelines
 
-### Statistical Analysis
+### Analysis
 
-- Prediction accuracy evaluation
-- Confidence calibration analysis
+- Statistical evaluation
+- Forecast comparison
+- Confidence analysis
 - Sensitivity analysis
-- Comparative forecasting evaluation
+- Calibration evaluation
 
 ## Future Improvements
 
@@ -184,7 +189,7 @@ Potential future improvements include:
 - Expanding analysis across multiple NCAA basketball seasons
 - Incorporating machine learning forecasting models
 - Developing real-time prediction pipelines
-- Improving probability calibration methods
+- Improving probability calibration techniques
 - Comparing additional prediction markets
 - Building interactive analytics dashboards
 
@@ -194,7 +199,7 @@ The complete research analysis is available in:
 
 ```
 
-papers/basketball_iq_kalshi_comparison_paper.pdf
+papers/kalshi_comparison_research_paper.pdf
 
 ```
 
@@ -202,4 +207,3 @@ papers/basketball_iq_kalshi_comparison_paper.pdf
 
 This project is released under the MIT License.
 ```
-
